@@ -27,7 +27,7 @@ class Migrator
     public function __construct(
         SessionInterface $session,
         VersionCollection $versionCollection,
-        VersionStorage $versionStorage
+        VersionStorage $versionStorage,
     ) {
         $this->session = $session;
         $this->versionCollection = $versionCollection;
@@ -105,8 +105,8 @@ class Migrator
     /**
      * Resolve the "to" version.
      *
-     * @param string $to
-     * @param string $from
+     * @param string|null $to
+     * @param string      $from
      *
      * @return string
      */

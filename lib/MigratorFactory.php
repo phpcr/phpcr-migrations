@@ -22,7 +22,7 @@ class MigratorFactory
     public function __construct(
         VersionStorage $storage,
         VersionFinder $finder,
-        SessionInterface $session
+        SessionInterface $session,
     ) {
         $this->storage = $storage;
         $this->finder = $finder;

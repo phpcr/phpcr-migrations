@@ -46,8 +46,7 @@ class VersionStorage
 
 [phpcrmig:versions] > nt:base
 +* (phpcrmig:version)
-EOT
-                , true);
+EOT, true);
         }
 
         $rootNode = $this->session->getRootNode();
